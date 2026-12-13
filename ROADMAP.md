@@ -7,7 +7,8 @@ This roadmap states direction, not delivery dates. Priorities change with mainta
 - Keep clean install, local GraphQL generation, lint, type-check, unit tests, and build green in CI.
 - Replace stale documentation with pages verified against the code.
 - Establish private vulnerability reporting and review historical credential exposure.
-- Triage the existing Playwright suite into deterministic public tests and service-dependent integration tests.
+- Keep the fixture-backed Playwright smoke tests in CI. The current suite covers the public shell, editorial guide navigation, and the mobile menu after hydration.
+- Finish classifying the historical Playwright specs into integration and authenticated groups, and report missing prerequisites before running them. See [issue #542](https://github.com/discours/discoursio-webapp/issues/542).
 - Improve accessibility incrementally, enabling Biome accessibility rules only with reviewed fixes.
 
 ## Next: improve the contributor environment
