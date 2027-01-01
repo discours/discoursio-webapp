@@ -106,7 +106,7 @@
     "yjs": "^13.6.27"
   },
   "dependencies": {
-    "form-data": "^4.0.6",
+    "form-data": "^4.0.7",
     "mailgun.js": "^12.9.0",
     "sharp": "0.35.5",
     "solid-sonner": "0.2.8"
